@@ -151,7 +151,7 @@ Connect the zero-dependency stdio MCP server so your coding agent searches and a
   "mcpServers": {
     "schema-md": {
       "command": "npx",
-      "args": ["-y", "schema-md", "mcp"]
+      "args": ["-y", "github:madireis/awesome-schema-md", "mcp"]
     }
   }
 }

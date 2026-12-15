@@ -1,0 +1,12 @@
+{
+  "measuredAt": "2026-12-15",
+  "node": "v26.8.1",
+  "runtimeDependencies": 0,
+  "schemaCount": 24,
+  "categories": 8,
+  "totalTables": 50,
+  "totalIndexes": 80,
+  "avgBlueprintKb": 3.15,
+  "validateAllMedianMs": 4.82,
+  "searchLatencyMs": 3.24
+}

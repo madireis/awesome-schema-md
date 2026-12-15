@@ -1,0 +1,5 @@
+docs/** linguist-documentation
+site/** linguist-vendored
+assets/** linguist-vendored
+examples/** linguist-documentation
+benchmarks/results.json linguist-generated

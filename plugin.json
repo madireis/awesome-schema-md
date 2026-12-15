@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "awesome-schema-md",
+  "version": "1.0.0",
+  "description": "Production database SCHEMA.md blueprints written for AI coding agents.",
+  "author": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "homepage": "https://github.com/madireis/awesome-schema-md",
+  "repository": "https://github.com/madireis/awesome-schema-md",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp"
+  ]
+}

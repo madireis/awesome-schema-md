@@ -1,0 +1,17 @@
+{
+  "name": "awesome-schema-md",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "awesome-schema-md",
+      "description": "Production database SCHEMA.md blueprints written for AI coding agents.",
+      "source": "./",
+      "skills": [
+        "./skills/awesome-schema-md"
+      ]
+    }
+  ]
+}

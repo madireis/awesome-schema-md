@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "awesome-schema-md",
+  "description": "Production database SCHEMA.md blueprints written for AI coding agents.",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "awesome-schema-md",
+      "description": "Production database SCHEMA.md blueprints written for AI coding agents.",
+      "source": "./",
+      "version": "1.0.0",
+      "category": "developer-tools"
+    }
+  ]
+}

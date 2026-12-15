@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="336" viewBox="0 0 860 336" fill="none" role="img" aria-label="schema-md — production database blueprints for coding agents">
+  <style>
+    text {
+      font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    
+      .l0 { opacity: 0; animation: show-l0 9.7s linear infinite; }
+      @keyframes show-l0 {
+        0%, 2.06% { opacity: 0; }
+        3.26%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l1 { opacity: 0; animation: show-l1 9.7s linear infinite; }
+      @keyframes show-l1 {
+        0%, 9.28% { opacity: 0; }
+        10.48%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l2 { opacity: 0; animation: show-l2 9.7s linear infinite; }
+      @keyframes show-l2 {
+        0%, 13.40% { opacity: 0; }
+        14.60%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l3 { opacity: 0; animation: show-l3 9.7s linear infinite; }
+      @keyframes show-l3 {
+        0%, 21.65% { opacity: 0; }
+        22.85%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l4 { opacity: 0; animation: show-l4 9.7s linear infinite; }
+      @keyframes show-l4 {
+        0%, 28.87% { opacity: 0; }
+        30.07%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l5 { opacity: 0; animation: show-l5 9.7s linear infinite; }
+      @keyframes show-l5 {
+        0%, 38.14% { opacity: 0; }
+        39.34%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l6 { opacity: 0; animation: show-l6 9.7s linear infinite; }
+      @keyframes show-l6 {
+        0%, 45.36% { opacity: 0; }
+        46.56%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l7 { opacity: 0; animation: show-l7 9.7s linear infinite; }
+      @keyframes show-l7 {
+        0%, 53.61% { opacity: 0; }
+        54.81%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l8 { opacity: 0; animation: show-l8 9.7s linear infinite; }
+      @keyframes show-l8 {
+        0%, 60.82% { opacity: 0; }
+        62.02%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="335" rx="14" fill="#0b101b" stroke="#1e293b" />
+  <path d="M1 14C1 6.82 6.82 1 14 1H846C853.18 1 859 6.82 859 14V40H1V14Z" fill="#111827" />
+  <line x1="1" y1="40.5" x2="859" y2="40.5" stroke="#1e293b" />
+  <circle cx="24" cy="20" r="6" fill="#ef4444" />
+  <circle cx="44" cy="20" r="6" fill="#f59e0b" />
+  <circle cx="64" cy="20" r="6" fill="#22c55e" />
+  <text x="430" y="25" text-anchor="middle" fill="#94a3b8" font-size="12.5">schema-md — production database blueprints for coding agents</text>
+  <g class="l0"><text x="26" y="78" fill="#34d399" font-weight="700">$</text><text x="44" y="78" fill="#f8fafc" font-weight="600">npx schema-md search ledger</text></g>
+  <g class="l1"><text x="26" y="104" fill="#38bdf8">  double-entry-ledger   Stripe-Style Double-Entry Ledger [fintech]</text></g>
+  <g class="l2"><text x="26" y="130" fill="#38bdf8">  llm-cost-eval-ledger  LLM Request Telemetry &amp; Eval Ledger [ai-search]</text></g>
+  <g class="l3"><text x="26" y="156" fill="#34d399" font-weight="700">$</text><text x="44" y="156" fill="#f8fafc" font-weight="600">npx schema-md add double-entry-ledger</text></g>
+  <g class="l4"><text x="26" y="182" fill="#34d399">✓ Wrote SCHEMA.md (Stripe-Style Double-Entry Ledger, 3.3 KB)</text></g>
+  <g class="l5"><text x="26" y="208" fill="#34d399" font-weight="700">$</text><text x="44" y="208" fill="#f8fafc" font-weight="600">npx schema-md add multi-tenant-rls --out docs/RLS-SCHEMA.md</text></g>
+  <g class="l6"><text x="26" y="234" fill="#34d399">✓ Wrote docs/RLS-SCHEMA.md (PostgreSQL FORCE RLS, 3.1 KB)</text></g>
+  <g class="l7"><text x="26" y="260" fill="#34d399" font-weight="700">$</text><text x="44" y="260" fill="#f8fafc" font-weight="600">npx schema-md validate</text></g>
+  <g class="l8"><text x="26" y="286" fill="#34d399">✓ Validated 24 schemas (50 tables, 80 indexes) in 4.82ms</text></g>
+  <rect class="cursor" x="26" y="299" width="9" height="16" rx="2" fill="#34d399" />
+</svg>

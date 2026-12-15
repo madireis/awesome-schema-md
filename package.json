@@ -1,0 +1,54 @@
+{
+  "name": "schema-md",
+  "version": "1.0.0",
+  "type": "module",
+  "mcpName": "io.github.madireis/awesome-schema-md",
+  "description": "Production database SCHEMA.md blueprints written for AI coding agents — drop one file into your repo to prevent race conditions, missing indexes, and broken multi-tenancy.",
+  "license": "MIT",
+  "bin": {
+    "schema-md": "./bin/schema-md.mjs"
+  },
+  "main": "./src/index.mjs",
+  "files": [
+    "bin",
+    "src",
+    "schemas",
+    "skills",
+    "plugin.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".agents",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/schemas.test.mjs",
+    "validate": "node bin/schema-md.mjs validate",
+    "bench": "node benchmarks/run-bench.mjs"
+  },
+  "keywords": [
+    "database",
+    "postgresql",
+    "sqlite",
+    "schema",
+    "schema-md",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp",
+    "mcp-server",
+    "backend",
+    "system-design",
+    "vibe-coding"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madireis/awesome-schema-md.git"
+  },
+  "homepage": "https://madireis.github.io/awesome-schema-md/",
+  "dependencies": {}
+}

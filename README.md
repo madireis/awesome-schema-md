@@ -32,7 +32,7 @@
   <a href="#catalog-24-production-blueprints"><strong>All 24 Schemas</strong></a> ·
   <a href="#mcp-server--agent-skills"><strong>MCP &amp; Skills</strong></a> ·
   <a href="#benchmarks"><strong>Benchmarks</strong></a> ·
-  <a href="site/index.html"><strong>Web Catalog</strong></a>
+  <a href="https://madireis.github.io/awesome-schema-md/"><strong>Web Catalog</strong></a>
 </p>
 
 <picture>
@@ -67,16 +67,16 @@ Every blueprint contains **5 mandatory sections**:
 
 ```bash
 # Browse all 24 blueprints
-npx schema-md list
+npx github:madireis/awesome-schema-md list
 
 # Search by domain or problem
-npx schema-md search ledger
+npx github:madireis/awesome-schema-md search ledger
 
 # Drop the blueprint straight into your project root as SCHEMA.md
-npx schema-md add double-entry-ledger
+npx github:madireis/awesome-schema-md add double-entry-ledger
 
 # Or place multiple blueprints inside docs/schemas/
-npx schema-md add multi-tenant-rls --out docs/schemas/RLS.md
+npx github:madireis/awesome-schema-md add multi-tenant-rls --out docs/schemas/RLS.md
 ```
 
 ### Install as an Agent Skill / Plugin or MCP Server
@@ -90,8 +90,8 @@ npx skills add madireis/awesome-schema-md
 /plugin install awesome-schema-md@awesome-schema-md
 
 # Register stdio MCP server so your agent fetches schemas on demand
-claude mcp add schema-md -- npx -y schema-md mcp
-codex mcp add schema-md -- npx -y schema-md mcp
+claude mcp add schema-md -- npx -y github:madireis/awesome-schema-md mcp
+codex mcp add schema-md -- npx -y github:madireis/awesome-schema-md mcp
 ```
 
 <p align="center">

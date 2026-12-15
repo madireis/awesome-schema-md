@@ -21,8 +21,8 @@
 ## クイックスタート
 
 ```bash
-npx schema-md list
-npx schema-md add double-entry-ledger
+npx github:madireis/awesome-schema-md list
+npx github:madireis/awesome-schema-md add double-entry-ledger
 npx skills add madireis/awesome-schema-md
 ```
 

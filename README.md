@@ -174,6 +174,17 @@ Reproducible locally via `npm run bench` ([`benchmarks/results.json`](benchmarks
 | **Full catalog validation (median)** | **4.82 ms** |
 | **Keyword search latency** | **3.24 ms** |
 
+## Try on Glama
+
+You can inspect [awesome-schema-md on Glama](https://glama.ai/mcp/servers/@madireis/awesome-schema-md) before installing locally to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/@madireis/awesome-schema-md">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@madireis/awesome-schema-md/badge" alt="awesome-schema-md MCP server" />
+</a>
+
 ## License
 
 [MIT](LICENSE)

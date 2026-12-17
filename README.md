@@ -45,6 +45,8 @@
 ---
 
 ## Why `SCHEMA.md` Exists
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-awesome-schema-md-0fcced3c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-awesome-schema-md-0fcced3c)
+
 
 `DESIGN.md` fixed generic AI frontends. **Nothing fixed AI-generated databases.**
 

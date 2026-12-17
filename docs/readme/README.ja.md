@@ -19,6 +19,8 @@
 </div>
 
 ## クイックスタート
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-awesome-schema-md-0fcced3c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-awesome-schema-md-0fcced3c)
+
 
 ```bash
 npx github:madireis/awesome-schema-md list
